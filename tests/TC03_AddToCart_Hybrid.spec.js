@@ -1,8 +1,8 @@
 const {test, expect} = require('@playwright/test');//importing the required libraries for playwright
 
 
-{test('TC03_AddToCart_API', async ({request, page, context}) => 
-{
+test('TC03_AddToCart_API', async ({request, page, context}) => {
+
     //Start a session (open the URL)
 
     const homeRes = await request.get('https://www.cloudberrystore.services/');
@@ -89,5 +89,3 @@ const {test, expect} = require('@playwright/test');//importing the required libr
   // await expect(page.locator('input[name*="quantity"]')).toHaveValue('1');
 
 });
-
-};

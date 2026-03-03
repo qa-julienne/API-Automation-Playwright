@@ -4,7 +4,7 @@ const dataset = JSON.parse(JSON.stringify(require('../utils/CloudBerryStoreTestD
 const users = dataset.Sheet1; //get datasheet from Sheet1, which is the name of the array
 
 for(const data of users)
-{test(`TC02_Login_API-${data.username}`, async ({request}) => //each test run
+test(`TC02_Login_API-${data.username}`, async ({request}) => //each test run
 {
     // Step 1: Get the login page to establish session + obtain login_token
     const loginPageRes = await request.get("https://www.cloudberrystore.services/index.php?route=account/login&language=en-gb");
@@ -74,5 +74,4 @@ for(const data of users)
 
 
 
-    })
-};
+    });
